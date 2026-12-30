@@ -6,7 +6,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="xunit.v3" Version="4.0.3" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
     <ProjectReference Include="..\Core\ButtonBox.Core.csproj" />
     <!-- Build order only: AppOutputTests inspect the App's build output. -->
     <ProjectReference Include="..\App\ButtonBox.App.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
